@@ -1,0 +1,92 @@
+﻿// Daimond problem in inheritance
+
+namespace Inheritance
+{
+    public class InheritanceExample //Container class
+    { 
+        //Diamond problem scenario
+        public class Base
+        {
+            public void BaseMethod()
+            {
+                Console.WriteLine("This is a Base class method");
+            }
+        }
+        public class Derived1 : Base
+        {
+            public void Derived1Method()
+            {
+                Console.WriteLine("This is a Derived1 class method");
+            }
+        }
+        public class Derived2 : Base
+        {
+            public void Derived2Method()
+            {
+                Console.WriteLine("This is a Derived2 class method");
+            }
+        }
+        public class DerivedOfDerivedClass : Derived1, Derived2
+        {
+            public void DerivedOfDerivedClassMethod()
+            {
+                Console.WriteLine("This is a Derived1 class method");
+            }
+        }
+        public static void Main(string[] args)
+        {
+            
+        }
+    }
+}
+
+
+# Why is inheritance used?
+- Code reusability and method overriding
+
+# Can child class override private members?
+- No
+
+# What is base keyword?
+- Used to call parent constructor/method
+
+# What is method overriding?
+- Change parent method behavior using override
+
+
+# Interface : 
+
+🎯 Interview Questions You Can Expect
+
+✅ Basic
+1️⃣ What is an abstract class in C#?
+2️⃣ Can we create an object of an abstract class? Why not?
+3️⃣ What is an interface? Why do we use it?
+4️⃣ Can a class inherit multiple classes in C#? Why?
+5️⃣ How to resolve multiple inheritance in C#?
+
+✅ Intermediate
+6️⃣ Difference between Abstract Class & Interface?
+7️⃣ Why do we use “override”?
+8️⃣ What is Explicit Interface Implementation? Where do we use it?
+9️⃣ Can an abstract class contain concrete methods?
+🔟 Can interface methods have implementation? (Modern C# allows default interface methods ✅)
+
+✅ Advanced (Technical Round)
+11️⃣ If two interfaces have same method name, how will you implement both?
+12️⃣ What is runtime polymorphism?
+13️⃣ Why is this an example of hybrid inheritance?
+14️⃣ If we call CreateData() using class reference → which method runs? Why?
+
+# What is methd overloading?
+=> “Method Overloading is having multiple methods with the same name but different parameters within the same class. It is compile-time polymorphism.”
+
+# Explain CLR : 
+
+# RESTful principles : 
+ - uniform interface
+ - clint server 
+ - Stateless
+ - Cacheable
+ - Layered System
+ - Good To have optional Code on Demand
